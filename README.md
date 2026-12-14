@@ -32,6 +32,7 @@
 | [0126-word-ladder-ii](https://github.com/siyasriswal/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/siyasriswal/leetcode/tree/master/0127-word-ladder) |
 | [0168-excel-sheet-column-title](https://github.com/siyasriswal/leetcode/tree/master/0168-excel-sheet-column-title) |
+| [0224-basic-calculator](https://github.com/siyasriswal/leetcode/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/siyasriswal/leetcode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/siyasriswal/leetcode/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/siyasriswal/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -127,6 +128,7 @@
 | [0070-climbing-stairs](https://github.com/siyasriswal/leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/siyasriswal/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0168-excel-sheet-column-title](https://github.com/siyasriswal/leetcode/tree/master/0168-excel-sheet-column-title) |
+| [0224-basic-calculator](https://github.com/siyasriswal/leetcode/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/siyasriswal/leetcode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/siyasriswal/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/siyasriswal/leetcode/tree/master/0509-fibonacci-number) |
@@ -378,6 +380,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/siyasriswal/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0224-basic-calculator](https://github.com/siyasriswal/leetcode/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/siyasriswal/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/siyasriswal/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/siyasriswal/leetcode/tree/master/0503-next-greater-element-ii) |
@@ -531,6 +534,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0224-basic-calculator](https://github.com/siyasriswal/leetcode/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/siyasriswal/leetcode/tree/master/0509-fibonacci-number) |
 ## Combinatorics
 |  |
