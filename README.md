@@ -7,6 +7,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/siyasriswal/leetcode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/siyasriswal/leetcode/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/siyasriswal/leetcode/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/siyasriswal/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/siyasriswal/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/siyasriswal/leetcode/tree/master/0127-word-ladder) |
@@ -28,6 +29,7 @@
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/siyasriswal/leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0049-group-anagrams](https://github.com/siyasriswal/leetcode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/siyasriswal/leetcode/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/siyasriswal/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/siyasriswal/leetcode/tree/master/0127-word-ladder) |
@@ -177,6 +179,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/siyasriswal/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/siyasriswal/leetcode/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/siyasriswal/leetcode/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/siyasriswal/leetcode/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/siyasriswal/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/siyasriswal/leetcode/tree/master/0064-minimum-path-sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/siyasriswal/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -438,6 +441,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/siyasriswal/leetcode/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/siyasriswal/leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/siyasriswal/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/siyasriswal/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/siyasriswal/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
