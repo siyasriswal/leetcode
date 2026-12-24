@@ -16,6 +16,7 @@
 | [0217-contains-duplicate](https://github.com/siyasriswal/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/siyasriswal/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/siyasriswal/leetcode/tree/master/0268-missing-number) |
+| [0383-ransom-note](https://github.com/siyasriswal/leetcode/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/siyasriswal/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/siyasriswal/leetcode/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/siyasriswal/leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -38,6 +39,7 @@
 | [0242-valid-anagram](https://github.com/siyasriswal/leetcode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/siyasriswal/leetcode/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/siyasriswal/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/siyasriswal/leetcode/tree/master/0383-ransom-note) |
 | [0402-remove-k-digits](https://github.com/siyasriswal/leetcode/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/siyasriswal/leetcode/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/siyasriswal/leetcode/tree/master/0459-repeated-substring-pattern) |
@@ -57,6 +59,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/siyasriswal/leetcode/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/siyasriswal/leetcode/tree/master/0383-ransom-note) |
 | [1189-maximum-number-of-balloons](https://github.com/siyasriswal/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/siyasriswal/leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Depth-First Search
