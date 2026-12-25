@@ -163,6 +163,7 @@
 | [0268-missing-number](https://github.com/siyasriswal/leetcode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/siyasriswal/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0779-k-th-symbol-in-grammar](https://github.com/siyasriswal/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/siyasriswal/leetcode/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Database
 |  |
 | ------- |
@@ -254,6 +255,7 @@
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/siyasriswal/leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3364-minimum-positive-sum-subarray](https://github.com/siyasriswal/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/siyasriswal/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/siyasriswal/leetcode/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/siyasriswal/leetcode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/siyasriswal/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/siyasriswal/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -557,6 +559,7 @@
 | [0224-basic-calculator](https://github.com/siyasriswal/leetcode/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/siyasriswal/leetcode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/siyasriswal/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/siyasriswal/leetcode/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Combinatorics
 |  |
 | ------- |
@@ -597,4 +600,8 @@
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/siyasriswal/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Enumeration
+|  |
+| ------- |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/siyasriswal/leetcode/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 <!---LeetCode Topics End-->
