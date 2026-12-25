@@ -142,6 +142,7 @@
 | [0412-fizz-buzz](https://github.com/siyasriswal/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/siyasriswal/leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/siyasriswal/leetcode/tree/master/0523-continuous-subarray-sum) |
+| [0779-k-th-symbol-in-grammar](https://github.com/siyasriswal/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [0972-equal-rational-numbers](https://github.com/siyasriswal/leetcode/tree/master/0972-equal-rational-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/siyasriswal/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1140-stone-game-ii](https://github.com/siyasriswal/leetcode/tree/master/1140-stone-game-ii) |
@@ -161,6 +162,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/siyasriswal/leetcode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/siyasriswal/leetcode/tree/master/0371-sum-of-two-integers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/siyasriswal/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Database
 |  |
 | ------- |
@@ -554,6 +556,7 @@
 | ------- |
 | [0224-basic-calculator](https://github.com/siyasriswal/leetcode/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/siyasriswal/leetcode/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/siyasriswal/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Combinatorics
 |  |
 | ------- |
