@@ -160,6 +160,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/siyasriswal/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/siyasriswal/leetcode/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/siyasriswal/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0779-k-th-symbol-in-grammar](https://github.com/siyasriswal/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
@@ -196,6 +197,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/siyasriswal/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/siyasriswal/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/siyasriswal/leetcode/tree/master/0130-surrounded-regions) |
+| [0136-single-number](https://github.com/siyasriswal/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/siyasriswal/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/siyasriswal/leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siyasriswal/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
